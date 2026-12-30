@@ -30,7 +30,7 @@ A full-stack student awards voting platform built with Next.js, React, PostgreSQ
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/student-of-the-year.git
+   git clone https://github.com/bflya/student-of-the-year.git
    cd student-of-the-year
    ```
 
