@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+*.log
+*.csv
+*.dump
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+# Test and deployment output
+coverage/
+.vercel/
+*.tsbuildinfo
