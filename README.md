@@ -139,7 +139,3 @@ When submitting a change:
 2. Describe the changes you made.
 3. Test the affected functionality.
 4. Open a pull request with a clear summary.
-
-## License
-
-No license has been specified yet. Unless a license is added to this repository, do not assume that the code is available for reuse, modification, or redistribution.
